@@ -137,3 +137,13 @@ DSV-PROJECT/
 [⬆ Back to top](#-data-science--visualization-practical-lab)
 
 </div>
+
+---
+
+<div align="center">
+
+**Developed by Sparsh Shukla · Institute of Engineering & Technology**
+
+⭐ Star the repo if you find it useful!
+
+</div>
